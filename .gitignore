@@ -6,3 +6,7 @@
 *.ppt
 *.pptx
 *.ini
+.venv/*
+2891/SW-RS/*
+*.html
+*.ico

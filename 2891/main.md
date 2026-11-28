@@ -1,6 +1,6 @@
 # 白菜语斯瓦迪士核心词表
 
-![SW-RS](./SW-RS/images/SW-RS_横_透明.png)
+![SW-RS](./SW-RS_横_透明.png)
 
 | 序号 | 中文 | English | RS-U | RS-RC1 | RS-R&H | RS-S1C | 词性 | 注释 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
