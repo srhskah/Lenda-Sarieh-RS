@@ -34,7 +34,7 @@ For more information of Lenda Sarieh, visit [the official website](https://lenda
   - [根字段](2891/2891-S/RS根字段.md)
   - [区分序号](2891/2891-S/RS区分序号.md)
   - [日本人名转写](2891/2891-S/RS日本人名转写方案.md)
-  - [要素大全](2891\2891-S\RS要素大全.md)
+  - [要素大全](2891/2891-S/RS要素大全.md)
 - CN-EN-RS
   - [亚洲语言读音对照表](2891\CN-EN-RS\白菜语亚洲语言读音对照表.md)
   - [CN-EN-RS](2891\CN-EN-RS\CN-EN-RS.md)
