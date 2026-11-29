@@ -1,12 +1,14 @@
 # Lenda-Sarieh-RS
 
-Hello World! Hello Lenda Sarieh!
+Sarahah! Hello! 
 
-Sonec Yokusok Tohara Saekai Satu Neh Lenda Sarieh!!!
+Sarahah Saekai Kah! Hello World!
 
-Welcome to the World of Lenda Sarieh
+Sonec Yokusok Tohara Saekai Satu Neh **Lenda Sarieh**!!!
 
-欢迎来到白菜语的世界！
+Welcome to the World of **Lenda Sarieh**
+
+欢迎来到**白菜语**的世界！
 
 ---
 
@@ -28,7 +30,6 @@ For more information of Lenda Sarieh, visit [the official website](https://lenda
 
 - 2891-S
   - [数字系统](2891/2891-S/白菜语的数字系统.md)
-  - [语言手册](2891/2891-S/白菜语语言手册.md)
   - [IPA](2891/2891-S/白菜语语音对照国际音标.md)
   - [汉字词](<2891/2891-S/Hancha%20Mhai%20IDR%20RS.md>)
   - [根字段](2891/2891-S/RS根字段.md)
