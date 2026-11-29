@@ -28,6 +28,7 @@ For more information of Lenda Sarieh, visit [the official website](https://lenda
 
 #### 目录 / Contents / Seberti Dsan Mungja
 
+- [斯瓦迪士核心词表](./2891/main.md)
 - 2891-S
   - [数字系统](2891/2891-S/白菜语的数字系统.md)
   - [IPA](2891/2891-S/白菜语语音对照国际音标.md)

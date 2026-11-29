@@ -1,8 +1,10 @@
 # 白菜语斯瓦迪士核心词表
 
+[首页](../README)
+
 ![SW-RS](./SW-RS_横_透明.png)
 
-| 序号 | 中文 | English | RS-U | RS-RC1 | RS-R&H | RS-S1C | 词性 | 注释 |
+| 序号 | 中文 | English | RS-U | RS-RC1 | RS-ROH | RS-S1C | 词性 | 注释 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 我 | I | Aramona | A(1) | Aramona | 0122(1) | 代词(pron.) | RS原有词汇，以前仅限于宾格，现在主宾格都是这个，绝大多数场合都用Aramona指代“我” |
 | 1 | 我 | I | Yamasa | Y(1) | Yamasa | 1011-11(1) | 代词(pron.) | RS原有词汇，现多用于语气极强烈的场合，只能做主语 |
