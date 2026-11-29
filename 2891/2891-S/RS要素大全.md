@@ -1,8 +1,7 @@
 # RS要素大全
 
-# 白菜语（RS）要素大全
-## 人名、地名等专有名称
-### 人名（Myung Kuk Sequrah）
+### 人名、地名等专有名称
+##### 人名（Myung Kuk Sequrah）
 在白菜语中，人名有两种——相对应定义字段/对关字段（也称“相对姓名”，Relative Name，Myung Sam Seberti/MST）、绝对姓名（Absolute Name，Myung Sam Chak/MSC）
 相对应定义字段（MST）
 在RS中，MST一般仅用于工作场合或私人/正式通信。一个完整的MST可能指代一个人，也可能指代许多不同的人（带区分序号的除外），并且，一个MST不管是否带有区分序号，指代的人都会随语境的变化而变化。一个人的MST 结构为：
